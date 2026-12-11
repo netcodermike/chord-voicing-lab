@@ -7,7 +7,7 @@ Build and audition extended chords, inversions, and voice-leading between two ha
 ## What it does
 
 - Eight chord qualities in all keys
-- Inversion rotation and voice-motion inspection
+- Independent inversions for both chords and a note-by-note voice motion diagram
 - Sequence audition and JSON note export
 
 ## Requirements
@@ -39,3 +39,5 @@ No analytics or accounts are built in. Local file tools process only the paths y
 ## Development
 
 Run the validation commands above before submitting changes. GitHub Actions runs these checks on pushes and pull requests. See the workflow for the reproducible toolchain. A successful workflow verifies the tested paths; manual audio-device behavior is documented separately.
+
+Extended inversions keep pitches in ascending order. If sizes differ, the diagram leaves extra notes unpaired and labels them as entries or releases in the ledger.
